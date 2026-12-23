@@ -1,0 +1,32 @@
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: manager-role
+rules:
+- apiGroups:
+  - web.imyashkale.com
+  resources:
+  - webapps
+  verbs:
+  - create
+  - delete
+  - get
+  - list
+  - patch
+  - update
+  - watch
+- apiGroups:
+  - web.imyashkale.com
+  resources:
+  - webapps/finalizers
+  verbs:
+  - update
+- apiGroups:
+  - web.imyashkale.com
+  resources:
+  - webapps/status
+  verbs:
+  - get
+  - patch
+  - update

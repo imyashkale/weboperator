@@ -1,0 +1,10 @@
+apiVersion: web.imyashkale.com/v1
+kind: WebApp
+metadata:
+  labels:
+    app.kubernetes.io/name: weboperator
+    app.kubernetes.io/managed-by: kustomize
+  name: webapp-sample
+spec:
+  replicas: 3
+  image: nginx:1.28
