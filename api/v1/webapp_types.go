@@ -59,6 +59,9 @@ type WebAppStatus struct {
 
 	// +optional
 	ReadyReplicas int32 `json:"readyReplicas,omitempty"`
+
+	// +optional
+	ReadyConfigMap bool `json:"readyConfigMap,omitempty"`
 }
 
 // +kubebuilder:object:root=true
